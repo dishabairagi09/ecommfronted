@@ -1,0 +1,14 @@
+.product-card {
+  transition: all 0.3s ease;
+  border-radius: 12px;
+  background: #fff;
+}
+
+.product-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 25px rgba(0, 0, 0, 0.15);
+}
+
+.card-title {
+  font-size: 0.95rem;
+}
